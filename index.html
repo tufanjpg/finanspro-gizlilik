@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinansPro Gizlilik Politikası</title>
+<style>
+/* VOICE: resmî, sakin, güven veren bir sözleşme sayfası
+   IDEA: bankanın şube masasında verilen tek sayfalık bilgilendirme formu
+   PICTURE: üstte "veri nerede durur" şeması: telefon içinde kilitli kutu, internete giden yol kapalı
+   COLOUR and TYPE: beyaz zemin / gece lacivert; uygulamanın indigo rengi tek vurgu; Plus Jakarta Sans
+   LAYOUT: tek sütun, sonuç önce, ardından numaralı olmayan başlıklı bölümler */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1220);--ink:light-dark(#111827,#e7ebf3);--mut:light-dark(#5b6476,#97a3b8);--line:light-dark(#e3e7ee,#232c3f);--acc:light-dark(#4f46e5,#8b8afc);--soft:light-dark(#f3f4fb,#151c30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 64px}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font-size:20px;line-height:1.3;margin:36px 0 8px;letter-spacing:-.01em}
+p,li{max-width:68ch}
+.meta{color:var(--mut);font-size:14px}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="wrap">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:22px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--soft)}
+.hero svg{width:100%;height:auto;display:block}
+.sum{font-size:18px;line-height:1.55;margin:0}
+.sum b{color:var(--acc)}
+@media(max-width:600px){.hero{grid-template-columns:1fr;padding:18px}}
+</style>
+<h1>FinansPro Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 16 Aralık 2026 · Uygulama: FinansPro (Android) · <a href="#en">English</a></p>
+
+<section class="hero" aria-label="Özet">
+  <p class="sum"><b>Kısaca:</b> FinansPro girdiğiniz hiçbir bilgiyi toplamaz, göndermez veya paylaşmaz. Tüm kayıtlarınız yalnızca kendi telefonunuzda saklanır. Uygulamanın internete bağlanma izni bile yoktur.</p>
+  <svg viewBox="0 0 320 220" role="img" aria-label="Veriler telefonun içinde kalır; internete giden yol kapalıdır">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+    <rect x="34" y="14" width="118" height="196" rx="20" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="3"/>
+    <rect x="46" y="34" width="94" height="150" rx="10" fill="url(#g)"/>
+    <rect x="70" y="86" width="46" height="40" rx="7" fill="#fff" fill-opacity=".95"/>
+    <path d="M80 86v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="93" cy="103" r="5" fill="#4f46e5"/><rect x="91" y="105" width="4" height="10" rx="2" fill="#4f46e5"/>
+    <text x="93" y="152" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" font-family="inherit">Verileriniz</text>
+    <path d="M158 112 H238" stroke="currentColor" stroke-opacity=".45" stroke-width="3" stroke-dasharray="7 7"/>
+    <circle cx="198" cy="112" r="15" fill="var(--bg)" stroke="#e11d48" stroke-width="3"/>
+    <path d="M190 104l16 16M206 104l-16 16" stroke="#e11d48" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="272" cy="112" r="30" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="3"/>
+    <ellipse cx="272" cy="112" rx="13" ry="30" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="2.5"/>
+    <path d="M242 112h60" stroke="currentColor" stroke-opacity=".45" stroke-width="2.5"/>
+    <text x="272" y="166" text-anchor="middle" font-size="12.5" font-weight="600" fill="currentColor" fill-opacity=".7" font-family="inherit">İnternet</text>
+  </svg>
+</section>
+
+<h2>Hangi bilgileri işliyoruz?</h2>
+<p>FinansPro'ya kendiniz girdiğiniz gelir ve gider kayıtları, kredi kartı, KMH, kredi, taksit, borç, birikim ve bütçe bilgileri ile uygulama ayarları (örneğin maaş günü ve tema) yalnızca uygulamanın çalışabilmesi için cihazınızda saklanır. Kart numarası istenmez; kartlarda gösterilen son dört hane rastgele üretilir.</p>
+
+<h2>Bilgiler nerede saklanır?</h2>
+<p>Tüm veriler yalnızca telefonunuzdaki uygulama depolamasında tutulur. Geliştiricinin veya herhangi bir üçüncü tarafın sunucusuna gönderilmez. Uygulama Android'in internet erişim iznini istemez; bu nedenle verilerinizi teknik olarak dışarı aktaramaz.</p>
+
+<h2>Paylaşım, reklam ve analiz</h2>
+<p>FinansPro hiçbir veriyi üçüncü taraflarla paylaşmaz veya satmaz. Uygulamada reklam, analiz (istatistik) aracı, kullanıcı hesabı ya da izleme teknolojisi bulunmaz.</p>
+
+<h2>Yedekleme ve dışa aktarma</h2>
+<p>"Yedek Al" ve "Excel (CSV) Raporu İndir" özellikleri, yalnızca siz istediğinizde, sizin seçtiğiniz bir konuma dosya kaydeder. Bu dosyaları nerede saklayacağınız ve kiminle paylaşacağınız tamamen sizin kontrolünüzdedir. Telefonunuzda Android'in otomatik yedekleme özelliği açıksa, Android uygulama verilerini kendi Google hesabınıza yedekleyebilir; bu işlem Google tarafından ve sizin ayarlarınıza göre yapılır, geliştirici bu yedeklere erişemez.</p>
+
+<h2>Verilerinizi silme</h2>
+<p>Uygulama içinde <b>Ayarlar → Her Şeyi Sıfırla</b> ile tüm kayıtlarınızı silebilirsiniz. Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek de tüm verileri kalıcı olarak siler. Geliştiricide verilerinizin kopyası bulunmadığından silinen veriler geri getirilemez.</p>
+
+<h2>Güvenlik</h2>
+<p>Veriler, Android'in her uygulamaya ayırdığı korumalı depolama alanında tutulur ve diğer uygulamalar tarafından okunamaz. Telefonunuzu ekran kilidiyle korumanızı öneririz.</p>
+
+<h2>Çocukların gizliliği</h2>
+<p>FinansPro 18 yaş altındaki kullanıcılara yönelik değildir ve kimseden bilerek kişisel bilgi toplamaz.</p>
+
+<h2>Finansal tavsiye değildir</h2>
+<p>Uygulamadaki "Finansal Analiz" bölümü yalnızca sizin girdiğiniz rakamlardan cihaz üzerinde otomatik özetler üretir. Yatırım, kredi veya hukuki tavsiye niteliği taşımaz. FinansPro bir bankacılık, kredi veya ödeme hizmeti sunmaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika güncellenirse yeni metin bu sayfada yayımlanır ve yukarıdaki yürürlük tarihi değiştirilir.</p>
+
+<h2>İletişim</h2>
+<p>Bu politika hakkındaki sorularınız için Google Play'deki FinansPro sayfasında yer alan geliştirici e-posta adresine yazabilirsiniz.</p>
+
+<h2 id="en" style="margin-top:56px;padding-top:24px;border-top:1px solid var(--line)">Privacy Policy (English)</h2>
+<p class="meta">Effective date: 16 December 2026 · App: FinansPro (Android)</p>
+<p><b>In short:</b> FinansPro does not collect, transmit or share any of the information you enter. All records stay only on your phone. The app does not even request permission to access the internet.</p>
+<p><b>Data we process.</b> The income and expense entries, credit cards, overdraft accounts, loans, installments, debts, savings, budgets, recurring entries and app settings you enter are stored on your device solely so the app can work. Card numbers are never requested; the last four digits shown on cards are randomly generated.</p>
+<p><b>Sharing, ads and analytics.</b> FinansPro does not share or sell any data. It contains no advertising, analytics, user accounts or tracking technology.</p>
+<p><b>Backups and exports.</b> "Back up" and "Download Excel (CSV) report" save a file only when you ask, to a location you choose. If Android's automatic backup is enabled on your phone, Android may back up app data to your own Google account; this is handled by Google under your settings and the developer has no access to it.</p>
+<p><b>Deleting your data.</b> Use <b>Settings → Reset everything</b> in the app, clear the app's data in Android settings, or uninstall the app. The developer holds no copy, so deleted data cannot be recovered.</p>
+<p><b>Children.</b> FinansPro is not directed at anyone under 18.</p>
+<p><b>Not financial advice.</b> The "Insights" section only summarises the figures you enter, on your device. It is not investment, credit or legal advice. FinansPro does not provide banking, lending or payment services.</p>
+<p><b>Changes and contact.</b> Updates to this policy are published on this page with a new effective date. For questions, write to the developer email address shown on the FinansPro page on Google Play.</p>
+
+</main>
+</body>
+</html>
